@@ -1,0 +1,28 @@
+.stMainBlockContainer { max-width: 1480px; padding: 3.25rem 3.6% 3rem; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stDecoration"] { display:none; }
+.brand { display:flex; align-items:center; gap:13px; line-height:1.1; }
+.mark {width:43px;height:43px; background:#32d0b3; border-radius:13px; display:flex; gap:3px; align-items:flex-end; justify-content:center; padding-bottom:10px; }
+.mark i { width:5px; height:10px; background:#0a2530; border-radius:2px; }
+.mark i:nth-child(2) {height:16px;}
+.mark i:nth-child(3) {height:23px;}
+[data-testid="stAppDeployButton"] { display:none; }
+.brand strong { font-size:1.55rem; letter-spacing:-.05em; }
+.brand small { display:block; font-size: .78rem; opacity:.66; margin-top:5px; }
+.stTabs [role="tablist"] { gap: 2rem; }
+.stTabs [role="tab"] { padding:0 0 .6rem; height:2.7rem; }
+.stTabs [role="tab"] p { font-size: 1rem; font-weight:600; }
+.stTabs [role="tabpanel"] { padding-top:1.15rem; }
+.stMain [class*="st-key-panel_"] {background:rgba(125,151,197,.05); border-radius:16px;}
+.stMain [data-testid="stMetric"] { background:rgba(125,151,197,.07); border-radius:14px; padding:.2rem .45rem; }
+.stMain [data-testid="stMetricLabel"] p {font-size:.9rem; opacity:.78;}
+.stMain [data-testid="stMetricValue"] { font-size:clamp(1.3rem,2.1vw,2.15rem); letter-spacing:-.035em; font-weight:600; }
+.stMain [class*="st-key-positive"] [data-testid="stMetricValue"] {color:#25b99e;}
+.stMain [class*="st-key-negative"] [data-testid="stMetricValue"] {color:#ef7587;}
+.stMain h3 {font-size:1.12rem; letter-spacing:-.015em; padding:.35rem 0;}
+.stMain [data-testid="stCaptionContainer"] p {font-size:.86rem;}
+@media(max-width: 770px) {
+.stMainBlockContainer { padding:3.1rem 1rem 2rem; }
+.stTabs [role="tablist"] {gap:.9rem;}
+.stTabs [role="tab"] p {font-size:.84rem;}
+}

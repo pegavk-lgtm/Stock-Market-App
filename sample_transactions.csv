@@ -1,0 +1,39 @@
+date,symbol,action,quantity,price,fees,dividend,sector
+2022-01-10,AAPL,BUY,25,171.50,0,0,Information Technology
+2022-02-14,MSFT,BUY,15,295.25,1,0,Information Technology
+2022-03-16,JPM,BUY,20,138.20,0,0,Financials
+2022-05-20,KO,BUY,48,60.10,0,0,Consumer Staples
+2022-07-11,AMZN,BUY,20,110.55,0,0,Consumer Discretionary
+2022-09-06,GOOGL,BUY,12,108.50,0,0,Communication Services
+2022-10-14,XOM,BUY,24,99.35,0,0,Energy
+2022-11-15,JNJ,BUY,14,175.80,1,0,Health Care
+2022-12-15,KO,DIVIDEND,0,0,0,21.12,Consumer Staples
+2023-01-17,AAPL,BUY,10,135.50,0,0,Information Technology
+2023-03-08,CAT,BUY,4,248.25,0,0,Industrials
+2023-04-21,NEE,BUY,35,78.50,0,0,Utilities
+2023-05-05,JPM,SELL,5,136.70,0.15,0,Financials
+2023-06-12,V,BUY,10,226.40,0,0,Financials
+2023-08-23,MSFT,BUY,5,327.20,0,0,Information Technology
+2023-09-12,JNJ,DIVIDEND,0,0,0,16.66,Health Care
+2023-11-17,DIS,BUY,20,94.60,0,0,Communication Services
+2024-01-22,PG,BUY,16,148.30,0,0,Consumer Staples
+2024-03-15,AMZN,SELL,6,174.20,0.20,0,Consumer Discretionary
+2024-04-01,KO,DIVIDEND,0,0,0,23.28,Consumer Staples
+2024-06-18,NVDA,BUY,25,133.10,0,0,Information Technology
+2024-08-12,UNH,BUY,6,568.60,0,0,Health Care
+2024-10-01,XOM,SELL,8,120.30,0.12,0,Energy
+2024-12-12,MSFT,DIVIDEND,0,0,0,16.60,Information Technology
+2025-02-18,AAPL,SELL,10,244.60,0.25,0,Information Technology
+2025-03-10,JPM,BUY,5,230.20,0,0,Financials
+2025-05-16,GOOGL,BUY,6.5,166.10,0,0,Communication Services
+2025-06-16,JNJ,SELL,4,155.80,0.10,0,Health Care
+2025-08-14,AAPL,DIVIDEND,0,0,0,6.50,Information Technology
+2025-10-20,NVDA,SELL,7,182.50,0.20,0,Information Technology
+2025-12-15,KO,DIVIDEND,0,0,0,24.48,Consumer Staples
+2026-01-12,V,BUY,2,325.40,0,0,Financials
+2026-03-18,DIS,BUY,5,110.20,0,0,Communication Services
+2026-05-05,PG,SELL,4,150.50,0.10,0,Consumer Staples
+2026-06-15,NEE,BUY,10,88.50,0,0,Utilities
+2026-08-20,JNJ,BUY,4,215.30,0,0,Health Care
+2026-09-10,MSFT,DIVIDEND,0,0,0,18.20,Information Technology
+2026-11-06,AMZN,BUY,3,211.50,0,0,Consumer Discretionary

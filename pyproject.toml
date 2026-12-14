@@ -1,0 +1,23 @@
+[project]
+name = "stock-portfolio-analyzer"
+version = "0.1.0"
+description = "Local US stock portfolio analysis with Streamlit"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "streamlit>=1.52,<2",
+    "pandas>=2.2,<3",
+    "plotly>=6,<7",
+    "pyxirr>=0.10,<1",
+    "yfinance>=0.2.66,<2",
+    "tzdata",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
