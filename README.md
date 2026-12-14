@@ -2,6 +2,8 @@
 
 Folio is a local Streamlit dashboard for US stock portfolios. Import a CSV, review holdings by stock or sector, and compare historical performance with the S&P 500. The app tracks long positions in USD.
 
+[Watch the Folio demo](https://raw.githubusercontent.com/pegavk-lgtm/Stock-Market-App/main/output/video/Folio-demo.mp4) (2:04, silent, 1080p) to see how to launch the app, import a sample CSV and explore all three tabs.
+
 ![Folio portfolio overview with fictional sample holdings](docs/screenshots/overview.jpg)
 
 [Transactions screenshot](docs/screenshots/transactions.jpg) · [Historical performance screenshot](docs/screenshots/history.jpg) · [Architecture diagram](system%20design/stock-portfolio-architecture.png)
